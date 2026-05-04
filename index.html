@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-initials">YN</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-brand">Your Name</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="mailto:you@example.com" class="nav-email">you@example.com</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <div class="mobile-email">you@example.com</div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <!-- Decorative ornamental SVG lines -->
+    <div class="hero-ornament hero-ornament-tl">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 10 L60 10 L60 60" stroke="#c9a84c" stroke-width="0.6" opacity="0.5"/>
+        <path d="M10 10 L10 60 L60 60" stroke="#c9a84c" stroke-width="0.6" opacity="0.3"/>
+        <circle cx="10" cy="10" r="2.5" fill="#c9a84c" opacity="0.6"/>
+      </svg>
+    </div>
+    <div class="hero-ornament hero-ornament-br">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M110 110 L60 110 L60 60" stroke="#c9a84c" stroke-width="0.6" opacity="0.5"/>
+        <path d="M110 110 L110 60 L60 60" stroke="#c9a84c" stroke-width="0.6" opacity="0.3"/>
+        <circle cx="110" cy="110" r="2.5" fill="#c9a84c" opacity="0.6"/>
+      </svg>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <div class="eyebrow-line"></div>
+        <span>Creative Professional</span>
+        <div class="eyebrow-line"></div>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-row">
+          <em class="title-italic">Crafting</em>
+        </span>
+        <span class="title-row title-serif">
+          Exceptional
+        </span>
+        <span class="title-row">
+          <em class="title-italic">Digital</em> <span class="title-serif-sm">Work</span>
+        </span>
+      </h1>
+
+      <p class="hero-sub">
+        Designer &amp; Developer with a passion for refined, purposeful experiences.
+        Every pixel considered. Every interaction intentional.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#work" class="cta-gold">View Portfolio</a>
+        <a href="#contact" class="cta-text">Begin a Project <span class="cta-arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="hero-footer-bar">
+      <div class="hero-stat"><span class="stat-n">8+</span><span class="stat-l">Years of Experience</span></div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat"><span class="stat-n">60+</span><span class="stat-l">Projects Delivered</span></div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat"><span class="stat-n">100%</span><span class="stat-l">Client Satisfaction</span></div>
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE DIVIDER -->
+  <div class="ribbon">
+    <div class="ribbon-track">
+      <span>Design</span><span class="diamond">◆</span>
+      <span>Development</span><span class="diamond">◆</span>
+      <span>Strategy</span><span class="diamond">◆</span>
+      <span>Branding</span><span class="diamond">◆</span>
+      <span>Motion</span><span class="diamond">◆</span>
+      <span>UX Research</span><span class="diamond">◆</span>
+      <span>Design</span><span class="diamond">◆</span>
+      <span>Development</span><span class="diamond">◆</span>
+      <span>Strategy</span><span class="diamond">◆</span>
+      <span>Branding</span><span class="diamond">◆</span>
+      <span>Motion</span><span class="diamond">◆</span>
+      <span>UX Research</span><span class="diamond">◆</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label-wrap">
+        <div class="label-line"></div>
+        <span class="section-label">About</span>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-image-col">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <!-- Replace with: <img src="assets/photo.jpg" alt="Your Name"> -->
+              <svg viewBox="0 0 260 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="placeholder-svg">
+                <rect width="260" height="320" fill="#f5f0e8"/>
+                <circle cx="130" cy="120" r="55" fill="#e8dcc8"/>
+                <ellipse cx="130" cy="290" rx="85" ry="60" fill="#e8dcc8"/>
+                <text x="130" y="195" text-anchor="middle" font-size="11" fill="#c9a84c" font-family="Cinzel, serif" letter-spacing="2">YOUR PHOTO</text>
+              </svg>
+            </div>
+            <div class="photo-caption">
+              <span>Your City, Country</span>
+            </div>
+          </div>
+          <div class="about-years">
+            <span class="years-num">8</span>
+            <span class="years-label">Years<br/>in Practice</span>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <h2 class="section-title">
+            A craftsperson at<br/><em>heart and screen.</em>
+          </h2>
+          <p class="about-lead">
+            I believe the finest digital work is indistinguishable from art — purposeful, 
+            enduring, and deeply considered. I bring that philosophy to every project I undertake.
+          </p>
+          <p class="about-body">
+            With over eight years working at the intersection of design and technology, 
+            I've partnered with luxury brands, cultural institutions, and ambitious startups 
+            to create experiences that resonate long after the first interaction.
+          </p>
+          <p class="about-body">
+            My process is unhurried and thorough. I take the time to understand not just 
+            what you need, but why — and then I build something worthy of that understanding.
+          </p>
+
+          <div class="about-details-grid">
+            <div class="detail-item">
+              <span class="detail-k">Discipline</span>
+              <span class="detail-v">Design &amp; Development</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-k">Availability</span>
+              <span class="detail-v"><span class="avail-dot"></span> Available Q3 2025</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-k">Focus</span>
+              <span class="detail-v">Premium Digital Experiences</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-k">Education</span>
+              <span class="detail-v">B.Des — Your University</span>
+            </div>
+          </div>
+
+          <a href="assets/resume.pdf" class="cta-outline" download>
+            Download Résumé
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1v8M3 6l4 4 4-4M1 12h12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-label-wrap">
+        <div class="label-line"></div>
+        <span class="section-label">Selected Work</span>
+      </div>
+      <h2 class="section-title">Projects of <em>distinction.</em></h2>
+
+      <div class="projects-list">
+
+        <article class="project-item" data-index="01">
+          <div class="project-visual" style="--c1:#e8d5b5;--c2:#c9a84c;">
+            <div class="project-visual-inner">
+              <div class="pv-shape pv-shape-1"></div>
+              <div class="pv-shape pv-shape-2"></div>
+              <div class="pv-label">Branding / Web</div>
+            </div>
+          </div>
+          <div class="project-details">
+            <div class="project-meta">
+              <span class="project-year">2024</span>
+              <div class="project-tags-inline">
+                <span>Figma</span><span>Next.js</span><span>Framer</span>
+              </div>
+            </div>
+            <h3 class="project-title">Maison Aurore — Luxury Brand Identity</h3>
+            <p class="project-desc">
+              Complete brand identity and digital presence for a Parisian haute couture atelier. 
+              Crafted a visual language that honours heritage while embracing modernity.
+            </p>
+            <a href="#" class="project-link">View Case Study →</a>
+          </div>
+        </article>
+
+        <div class="project-divider"><span class="diamond">◆</span></div>
+
+        <article class="project-item project-item-reverse" data-index="02">
+          <div class="project-visual" style="--c1:#dce8e0;--c2:#4a7c59;">
+            <div class="project-visual-inner">
+              <div class="pv-shape pv-shape-1"></div>
+              <div class="pv-shape pv-shape-2"></div>
+              <div class="pv-label">Dashboard / SaaS</div>
+            </div>
+          </div>
+          <div class="project-details">
+            <div class="project-meta">
+              <span class="project-year">2024</span>
+              <div class="project-tags-inline">
+                <span>React</span><span>TypeScript</span><span>D3.js</span>
+              </div>
+            </div>
+            <h3 class="project-title">Verdant — Analytics Platform</h3>
+            <p class="project-desc">
+              A refined data visualization platform for sustainability-focused enterprises. 
+              Complex data made elegant, legible, and genuinely beautiful.
+            </p>
+            <a href="#" class="project-link">View Case Study →</a>
+          </div>
+        </article>
+
+        <div class="project-divider"><span class="diamond">◆</span></div>
+
+        <article class="project-item" data-index="03">
+          <div class="project-visual" style="--c1:#e8e0d5;--c2:#8b6914;">
+            <div class="project-visual-inner">
+              <div class="pv-shape pv-shape-1"></div>
+              <div class="pv-shape pv-shape-2"></div>
+              <div class="pv-label">E-Commerce</div>
+            </div>
+          </div>
+          <div class="project-details">
+            <div class="project-meta">
+              <span class="project-year">2023</span>
+              <div class="project-tags-inline">
+                <span>Shopify</span><span>React</span><span>Node.js</span>
+              </div>
+            </div>
+            <h3 class="project-title">The Atelier Shop — Curated E-Commerce</h3>
+            <p class="project-desc">
+              A bespoke online boutique for a fine goods retailer. Elevated the shopping 
+              experience with editorial photography, smooth transitions, and a frictionless checkout.
+            </p>
+            <a href="#" class="project-link">View Case Study →</a>
+          </div>
+        </article>
+
+        <div class="project-divider"><span class="diamond">◆</span></div>
+
+        <article class="project-item project-item-reverse" data-index="04">
+          <div class="project-visual" style="--c1:#dde0e8;--c2:#3d4a6b;">
+            <div class="project-visual-inner">
+              <div class="pv-shape pv-shape-1"></div>
+              <div class="pv-shape pv-shape-2"></div>
+              <div class="pv-label">Mobile App</div>
+            </div>
+          </div>
+          <div class="project-details">
+            <div class="project-meta">
+              <span class="project-year">2023</span>
+              <div class="project-tags-inline">
+                <span>React Native</span><span>Firebase</span><span>Figma</span>
+              </div>
+            </div>
+            <h3 class="project-title">Nocturne — Wellness Application</h3>
+            <p class="project-desc">
+              A sleep and mindfulness app with a calm, nocturnal aesthetic. 
+              Designed for quiet moments — serene interactions, gentle haptics, thoughtful pacing.
+            </p>
+            <a href="#" class="project-link">View Case Study →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-inner">
+      <div class="container">
+        <div class="section-label-wrap">
+          <div class="label-line label-line-light"></div>
+          <span class="section-label section-label-light">Services</span>
+        </div>
+        <h2 class="section-title section-title-light">What I <em>offer.</em></h2>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-num">I</div>
+            <h3>Brand Identity</h3>
+            <p>Logos, visual systems, and guidelines that give your brand a presence worth remembering. Built to last decades, not seasons.</p>
+            <div class="service-line"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">II</div>
+            <h3>Web Design &amp; Dev</h3>
+            <p>Websites that are as fast as they are beautiful. From concept through to deployment — no compromises on craft or performance.</p>
+            <div class="service-line"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">III</div>
+            <h3>UX &amp; Product Design</h3>
+            <p>Interfaces that guide without friction. Research-led, prototype-tested, and refined until every interaction earns its place.</p>
+            <div class="service-line"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">IV</div>
+            <h3>Creative Direction</h3>
+            <p>Strategic oversight for campaigns, launches, and rebrands. I bring cohesion to complex creative projects.</p>
+            <div class="service-line"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-label-wrap">
+        <div class="label-line"></div>
+        <span class="section-label">Testimonials</span>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial">
+          <div class="quote-mark">"</div>
+          <p>Working with them was a revelation. They understood our brand more deeply than we did ourselves — and translated that into a digital experience we're proud of.</p>
+          <footer>
+            <span class="testimonial-name">Claire Beaumont</span>
+            <span class="testimonial-title">Creative Director, Maison Aurore</span>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <div class="quote-mark">"</div>
+          <p>The attention to detail is extraordinary. Every decision felt considered, every interaction deliberate. The result exceeded every expectation we had.</p>
+          <footer>
+            <span class="testimonial-name">James Whitfield</span>
+            <span class="testimonial-title">CEO, Verdant Analytics</span>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <div class="quote-mark">"</div>
+          <p>Not just a vendor — a genuine creative partner. They challenged our assumptions in the best possible way and delivered something truly exceptional.</p>
+          <footer>
+            <span class="testimonial-name">Sofia Marchetti</span>
+            <span class="testimonial-title">Founder, The Atelier Shop</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-left">
+          <div class="section-label-wrap">
+            <div class="label-line"></div>
+            <span class="section-label">Contact</span>
+          </div>
+          <h2 class="section-title">Begin a<br/><em>conversation.</em></h2>
+          <p class="contact-intro">
+            Every exceptional project starts with a simple conversation. 
+            Tell me about what you're building — I'd love to be part of it.
+          </p>
+          <div class="contact-info">
+            <a href="mailto:you@example.com" class="contact-detail">
+              <span class="cd-label">Email</span>
+              <span class="cd-val">you@example.com</span>
+            </a>
+            <a href="tel:+10000000000" class="contact-detail">
+              <span class="cd-label">Phone</span>
+              <span class="cd-val">+1 (000) 000-0000</span>
+            </a>
+            <div class="contact-detail">
+              <span class="cd-label">Based in</span>
+              <span class="cd-val">Your City, Country</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="soc">LinkedIn</a>
+            <span class="soc-dot">·</span>
+            <a href="#" class="soc">Dribbble</a>
+            <span class="soc-dot">·</span>
+            <a href="#" class="soc">GitHub</a>
+            <span class="soc-dot">·</span>
+            <a href="#" class="soc">Instagram</a>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <form class="form" id="contactForm" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="fbudget">Project Budget</label>
+              <select id="fbudget">
+                <option value="" disabled selected>Select a range</option>
+                <option>Under $5,000</option>
+                <option>$5,000 – $15,000</option>
+                <option>$15,000 – $50,000</option>
+                <option>$50,000+</option>
+                <option>Let's discuss</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fmsg">Project Details</label>
+              <textarea id="fmsg" rows="5" placeholder="Tell me about your project, timeline, and what success looks like for you..." required></textarea>
+            </div>
+            <button type="submit" class="cta-gold full">
+              <span id="btnLabel">Send Enquiry</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8h14M9 2l6 6-6 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="form-note">I respond to all enquiries within 48 hours.</div>
+            <div class="form-success" id="formSuccess">
+              <span>✦</span> Thank you — I'll be in touch shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Your Name</div>
+      <div class="footer-mid">
+        <div class="footer-ornament">◆</div>
+        <span>© 2025 · All rights reserved · Crafted with care</span>
+      </div>
+      <a href="#home" class="footer-top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
